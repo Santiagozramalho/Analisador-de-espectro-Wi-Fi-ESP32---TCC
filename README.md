@@ -106,6 +106,8 @@ Espectograma2_4_atualizacao_limiar_serial/
     Botoes.ino                                      leitura dos botões
 tft_espi_config/
     User_Setup.h                                    configuração da biblioteca TFT_eSPI
+TESTE 2.4 - OFICINA/                                registros dos três ensaios descritos no TCC (imagens, registros em texto e fotos das telas)
+TESTE 2.4 - COTADA 209/                             testes adicionais (imagens, registros em texto e fotos das telas)
 ```
 
 A pasta do sketch precisa ter o mesmo nome do arquivo `.ino` principal, exigência da Arduino IDE.
