@@ -1,0 +1,76 @@
+TESTE REALIZADO NA OFICINA 19/11/2026 16:49 REDE TESTE CANAL 1
+Iniciando varreduras Wi-Fi...
+EXECUCAO numero=1 t_boot_ms=5458
+PARAMETROS versao=2.4 fator=1 limiar_det=-82 varreduras=5 canais=13
+clean_display()
+VARREDURA rodada=1 ok=1 ms=3190 encontradas=6
+--- Rodada 1/5 ---
+REDES encontradas=6 armazenadas=6
+REDE id=1DAA canal=1 rssi=-47 ssid=REDE TESTE
+REDE id=AAA0 canal=11 rssi=-69 ssid=Borges 2g
+REDE id=4D79 canal=1 rssi=-79 ssid=Jade
+REDE id=6D0D canal=6 rssi=-80 ssid=OsirMaxHeloisa
+REDE id=6507 canal=5 rssi=-86 ssid=Borges
+REDE id=6676 canal=3 rssi=-89 ssid=Mecanica
+Scores por canal: 92.6 66.8 40.2 23.7 19.9 22.5 15.0 12.0 15.9 25.5 36.0 25.5 13.2
+Rodada: melhor canal 8 | score 12.0 | ambiente Leve
+VARREDURA rodada=2 ok=1 ms=2989 encontradas=5
+--- Rodada 2/5 ---
+REDES encontradas=5 armazenadas=5
+REDE id=1DAA canal=1 rssi=-47 ssid=REDE TESTE
+REDE id=AAA0 canal=11 rssi=-69 ssid=Borges 2g
+REDE id=4D79 canal=1 rssi=-80 ssid=Jade
+REDE id=6507 canal=5 rssi=-83 ssid=Borges
+REDE id=6676 canal=3 rssi=-87 ssid=Mecanica
+Scores por canal: 92.1 68.5 42.0 22.5 13.4 8.7 4.1 5.7 13.2 25.5 36.0 25.5 13.2
+Rodada: melhor canal 7 | score 4.1 | ambiente Leve
+VARREDURA rodada=3 ok=1 ms=2990 encontradas=5
+--- Rodada 3/5 ---
+REDES encontradas=5 armazenadas=5
+REDE id=1DAA canal=1 rssi=-47 ssid=REDE TESTE
+REDE id=AAA0 canal=11 rssi=-69 ssid=Borges 2g
+REDE id=4D79 canal=1 rssi=-87 ssid=Jade
+REDE id=6676 canal=3 rssi=-89 ssid=Mecanica
+REDE id=6507 canal=5 rssi=-91 ssid=Borges
+Scores por canal: 78.2 55.8 29.5 9.8 0.6 0.2 0.0 4.5 13.2 25.5 36.0 25.5 13.2
+Rodada: melhor canal 7 | score 0.0 | ambiente Leve
+VARREDURA rodada=4 ok=1 ms=2989 encontradas=5
+--- Rodada 4/5 ---
+REDES encontradas=5 armazenadas=5
+REDE id=1DAA canal=1 rssi=-46 ssid=REDE TESTE
+REDE id=AAA0 canal=11 rssi=-69 ssid=Borges 2g
+REDE id=4D79 canal=1 rssi=-80 ssid=Jade
+REDE id=6507 canal=5 rssi=-84 ssid=Borges
+REDE id=6676 canal=3 rssi=-88 ssid=Mecanica
+Scores por canal: 93.2 68.3 40.3 20.3 11.2 7.3 3.5 5.5 13.2 25.5 36.0 25.5 13.2
+Rodada: melhor canal 7 | score 3.5 | ambiente Leve
+VARREDURA rodada=5 ok=1 ms=2989 encontradas=5
+--- Rodada 5/5 ---
+REDES encontradas=5 armazenadas=5
+REDE id=1DAA canal=1 rssi=-46 ssid=REDE TESTE
+REDE id=AAA0 canal=11 rssi=-70 ssid=Borges 2g
+REDE id=4D79 canal=1 rssi=-80 ssid=Jade
+REDE id=6676 canal=3 rssi=-86 ssid=Mecanica
+REDE id=6507 canal=5 rssi=-87 ssid=Borges
+Scores por canal: 94.3 70.2 41.9 19.2 7.3 4.2 1.8 4.8 12.7 24.3 34.3 24.3 12.7
+Rodada: melhor canal 7 | score 1.8 | ambiente Leve
+----------- ANALISE CONSOLIDADA -----------
+Canal  1  Int:  88.3  Redes: 1.8  Score:  90.1  Melhor em:0/5
+Canal  2  Int:  64.1  Redes: 1.8  Score:  65.9  Melhor em:0/5
+Canal  3  Int:  36.8  Redes: 2.0  Score:  38.8  Melhor em:0/5
+Canal  4  Int:  17.1  Redes: 2.0  Score:  19.1  Melhor em:0/5
+Canal  5  Int:  10.3  Redes: 0.2  Score:  10.5  Melhor em:0/5
+Canal  6  Int:   8.4  Redes: 0.2  Score:   8.6  Melhor em:0/5
+Canal  7  Int:   4.7  Redes: 0.2  Score:   4.9  Melhor em:4/5
+Canal  8  Int:   5.3  Redes: 1.2  Score:   6.5  Melhor em:1/5
+Canal  9  Int:  12.5  Redes: 1.2  Score:  13.7  Melhor em:0/5
+Canal 10  Int:  24.3  Redes: 1.0  Score:  25.3  Melhor em:0/5
+Canal 11  Int:  34.7  Redes: 1.0  Score:  35.7  Melhor em:0/5
+Canal 12  Int:  24.3  Redes: 1.0  Score:  25.3  Melhor em:0/5
+Canal 13  Int:  12.1  Redes: 1.0  Score:  13.1  Melhor em:0/5
+-------------------------------------------
+Melhor canal : 7 (melhor em 4 de 5 rodadas)
+Score medio  : 4.9
+Ambiente     : Leve
+Tempo total das 5 varreduras: 15453 ms
+RESULTADO versao=2.4 execucao=1 canal=7 score=4.87 ambiente=Leve media_interf=26.36 votos=4 validas=5 falhas=0 tempo_ms=15463

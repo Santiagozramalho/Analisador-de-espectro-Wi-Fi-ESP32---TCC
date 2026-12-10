@@ -1,0 +1,126 @@
+TESTE REALIZADO NO SEGUNDO ANDAR DA COTADA LAB 209 18/11/2026 17:01
+
+Iniciando varreduras Wi-Fi...
+EXECUCAO numero=4 t_boot_ms=795416
+PARAMETROS versao=2.4 fator=1 limiar_det=-82 varreduras=5 canais=13
+clean_display()
+VARREDURA rodada=1 ok=1 ms=2789 encontradas=25
+--- Rodada 1/5 ---
+REDES encontradas=25 armazenadas=15
+REDE id=B658 canal=11 rssi=-47 ssid=WUFPEL
+REDE id=B658 canal=6 rssi=-60 ssid=WUFPEL
+REDE id=B658 canal=6 rssi=-60 ssid=WUFPEL
+REDE id=B658 canal=6 rssi=-60 ssid=WUFPEL
+REDE id=519B canal=11 rssi=-63 ssid=212A
+REDE id=B658 canal=1 rssi=-65 ssid=WUFPEL
+REDE id=B658 canal=6 rssi=-66 ssid=WUFPEL
+REDE id=B658 canal=1 rssi=-67 ssid=WUFPEL
+REDE id=B658 canal=6 rssi=-68 ssid=WUFPEL
+REDE id=B658 canal=11 rssi=-68 ssid=WUFPEL
+REDE id=B658 canal=11 rssi=-70 ssid=WUFPEL
+REDE id=B658 canal=11 rssi=-70 ssid=WUFPEL
+REDE id=7243 canal=6 rssi=-72 ssid=Gateway_ConectaNOS
+REDE id=B658 canal=11 rssi=-72 ssid=WUFPEL
+REDE id=F166 canal=11 rssi=-75 ssid=Lab101
+Scores por canal: 82.0 58.0 61.7 105.8 185.7 262.7 185.7 130.3 134.9 199.5 282.0 199.5 103.2
+Rodada: melhor canal 2 | score 58.0 | ambiente Saturado
+VARREDURA rodada=2 ok=1 ms=2790 encontradas=23
+--- Rodada 2/5 ---
+REDES encontradas=23 armazenadas=15
+REDE id=B658 canal=11 rssi=-46 ssid=WUFPEL
+REDE id=B658 canal=6 rssi=-59 ssid=WUFPEL
+REDE id=B658 canal=6 rssi=-61 ssid=WUFPEL
+REDE id=B658 canal=6 rssi=-61 ssid=WUFPEL
+REDE id=519B canal=11 rssi=-63 ssid=212A
+REDE id=B658 canal=1 rssi=-64 ssid=WUFPEL
+REDE id=B658 canal=1 rssi=-66 ssid=WUFPEL
+REDE id=B658 canal=6 rssi=-67 ssid=WUFPEL
+REDE id=B658 canal=6 rssi=-68 ssid=WUFPEL
+REDE id=B658 canal=11 rssi=-69 ssid=WUFPEL
+REDE id=B658 canal=11 rssi=-69 ssid=WUFPEL
+REDE id=B658 canal=11 rssi=-70 ssid=WUFPEL
+REDE id=7243 canal=6 rssi=-71 ssid=Gateway_ConectaNOS
+REDE id=B658 canal=6 rssi=-74 ssid=WUFPEL
+REDE id=B658 canal=11 rssi=-74 ssid=WUFPEL
+Scores por canal: 85.3 60.3 66.3 115.9 204.2 288.7 204.2 136.4 128.1 179.8 254.3 179.8 92.9
+Rodada: melhor canal 2 | score 60.3 | ambiente Saturado
+VARREDURA rodada=3 ok=1 ms=2790 encontradas=24
+--- Rodada 3/5 ---
+REDES encontradas=24 armazenadas=15
+REDE id=B658 canal=11 rssi=-46 ssid=WUFPEL
+REDE id=B658 canal=6 rssi=-58 ssid=WUFPEL
+REDE id=B658 canal=6 rssi=-61 ssid=WUFPEL
+REDE id=B658 canal=6 rssi=-61 ssid=WUFPEL
+REDE id=519B canal=11 rssi=-63 ssid=212A
+REDE id=B658 canal=1 rssi=-66 ssid=WUFPEL
+REDE id=B658 canal=1 rssi=-67 ssid=WUFPEL
+REDE id=B658 canal=11 rssi=-67 ssid=WUFPEL
+REDE id=B658 canal=11 rssi=-68 ssid=WUFPEL
+REDE id=B658 canal=6 rssi=-69 ssid=WUFPEL
+REDE id=B658 canal=11 rssi=-69 ssid=WUFPEL
+REDE id=B658 canal=6 rssi=-71 ssid=WUFPEL
+REDE id=B658 canal=6 rssi=-72 ssid=WUFPEL
+REDE id=7243 canal=6 rssi=-72 ssid=Gateway_ConectaNOS
+REDE id=B658 canal=11 rssi=-73 ssid=WUFPEL
+Scores por canal: 80.3 56.8 64.1 113.7 200.7 283.7 200.7 135.5 130.5 185.7 262.7 185.7 95.8
+Rodada: melhor canal 2 | score 56.8 | ambiente Saturado
+VARREDURA rodada=4 ok=1 ms=2989 encontradas=24
+--- Rodada 4/5 ---
+REDES encontradas=24 armazenadas=15
+REDE id=B658 canal=11 rssi=-46 ssid=WUFPEL
+REDE id=B658 canal=6 rssi=-58 ssid=WUFPEL
+REDE id=B658 canal=6 rssi=-61 ssid=WUFPEL
+REDE id=B658 canal=6 rssi=-61 ssid=WUFPEL
+REDE id=519B canal=11 rssi=-63 ssid=212A
+REDE id=B658 canal=1 rssi=-64 ssid=WUFPEL
+REDE id=F736 canal=2 rssi=-65 ssid=Labmat
+REDE id=B658 canal=6 rssi=-67 ssid=WUFPEL
+REDE id=B658 canal=1 rssi=-68 ssid=WUFPEL
+REDE id=B658 canal=11 rssi=-68 ssid=WUFPEL
+REDE id=B658 canal=11 rssi=-68 ssid=WUFPEL
+REDE id=B658 canal=11 rssi=-69 ssid=WUFPEL
+REDE id=B658 canal=6 rssi=-73 ssid=WUFPEL
+REDE id=B658 canal=6 rssi=-73 ssid=WUFPEL
+REDE id=7243 canal=6 rssi=-73 ssid=Gateway_ConectaNOS
+Scores por canal: 112.2 100.7 94.5 128.2 203.5 280.3 198.3 130.3 118.7 163.7 231.7 163.7 84.3
+Rodada: melhor canal 13 | score 84.3 | ambiente Saturado
+VARREDURA rodada=5 ok=1 ms=2990 encontradas=24
+--- Rodada 5/5 ---
+REDES encontradas=24 armazenadas=15
+REDE id=B658 canal=11 rssi=-47 ssid=WUFPEL
+REDE id=B658 canal=6 rssi=-57 ssid=WUFPEL
+REDE id=B658 canal=6 rssi=-60 ssid=WUFPEL
+REDE id=B658 canal=6 rssi=-61 ssid=WUFPEL
+REDE id=519B canal=11 rssi=-63 ssid=212A
+REDE id=B658 canal=1 rssi=-65 ssid=WUFPEL
+REDE id=F736 canal=2 rssi=-66 ssid=Labmat
+REDE id=B658 canal=1 rssi=-67 ssid=WUFPEL
+REDE id=B658 canal=11 rssi=-67 ssid=WUFPEL
+REDE id=B658 canal=6 rssi=-68 ssid=WUFPEL
+REDE id=B658 canal=11 rssi=-68 ssid=WUFPEL
+REDE id=B658 canal=11 rssi=-69 ssid=WUFPEL
+REDE id=B658 canal=6 rssi=-70 ssid=WUFPEL
+REDE id=7243 canal=6 rssi=-73 ssid=Gateway_ConectaNOS
+REDE id=B658 canal=11 rssi=-74 ssid=WUFPEL
+Scores por canal: 111.0 99.0 90.2 119.1 187.2 257.7 182.2 125.4 125.8 183.3 259.3 183.3 94.7
+Rodada: melhor canal 3 | score 90.2 | ambiente Saturado
+----------- ANALISE CONSOLIDADA -----------
+Canal  1  Int:  91.8  Redes: 2.4  Score:  94.2  Melhor em:0/5
+Canal  2  Int:  72.6  Redes: 2.4  Score:  75.0  Melhor em:3/5
+Canal  3  Int:  66.3  Redes: 9.0  Score:  75.3  Melhor em:1/5
+Canal  4  Int: 107.5  Redes: 9.0  Score: 116.5  Melhor em:0/5
+Canal  5  Int: 189.2  Redes: 7.0  Score: 196.2  Melhor em:0/5
+Canal  6  Int: 268.0  Redes: 6.6  Score: 274.6  Melhor em:0/5
+Canal  7  Int: 187.6  Redes: 6.6  Score: 194.2  Melhor em:0/5
+Canal  8  Int: 119.0  Redes:12.6  Score: 131.6  Melhor em:0/5
+Canal  9  Int: 115.0  Redes:12.6  Score: 127.6  Melhor em:0/5
+Canal 10  Int: 176.4  Redes: 6.0  Score: 182.4  Melhor em:0/5
+Canal 11  Int: 252.0  Redes: 6.0  Score: 258.0  Melhor em:0/5
+Canal 12  Int: 176.4  Redes: 6.0  Score: 182.4  Melhor em:0/5
+Canal 13  Int:  88.2  Redes: 6.0  Score:  94.2  Melhor em:1/5
+-------------------------------------------
+Melhor canal : 2 (melhor em 3 de 5 rodadas)
+Score medio  : 75.0
+Ambiente     : Saturado
+Tempo total das 5 varreduras: 14849 ms
+RESULTADO versao=2.4 execucao=4 canal=2 score=74.97 ambiente=Saturado media_interf=146.93 votos=3 validas=5 falhas=0 tempo_ms=14849
